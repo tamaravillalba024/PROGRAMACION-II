@@ -1,0 +1,5 @@
+DOC001|Juan|Pérez|12345678|juan.perez@universidad.edu|123456789|Matemática|Titular
+DOC002|María|González|87654321|maria.gonzalez@universidad.edu|987654321|Física|Adjunto
+DOC003|Carlos|Rodríguez|11223344|carlos.rodriguez@universidad.edu|456789123|Química|Asociado
+DOC004|Ana|López|55667788|ana.lopez@universidad.edu|789123456|Historia|Auxiliar
+DOC005|Pedro|Martínez|99887766|pedro.martinez@universidad.edu|321654987|Inglés|Interino
